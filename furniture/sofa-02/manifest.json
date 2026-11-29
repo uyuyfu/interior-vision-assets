@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sofa-02",
+  "slug": "sofa-02",
+  "name": {
+    "en": "Sofa 02",
+    "fa": "مبل ۰۲"
+  },
+  "category": "furniture",
+  "subcategory": "sofas",
+  "usage": "user-provided",
+  "source": {
+    "type": "user-upload",
+    "original_filename": "sofa_02_4k.zip",
+    "notes": "Original uploaded archive preserved unchanged. Canonical source URL and author have not yet been confirmed."
+  },
+  "license": {
+    "name": "unknown_pending_confirmation",
+    "redistribution_verified": false,
+    "evidence": "Pending confirmation of canonical source and license. Do not redistribute or expose public delivery URLs."
+  },
+  "geometry": {
+    "mesh_count": 2,
+    "triangle_count": 2728
+  },
+  "files": [
+    {
+      "role": "source",
+      "path": "furniture/sofa-02/sofa_02_4k.zip",
+      "format": "zip",
+      "bytes": 4981448
+    },
+    {
+      "role": "master",
+      "path": "furniture/sofa-02/master.glb",
+      "format": "glb",
+      "bytes": 4979156
+    },
+    {
+      "role": "mobile",
+      "path": "furniture/sofa-02/mobile.glb",
+      "format": "glb",
+      "bytes": 472816,
+      "compression": "JPEG textures resized to max 1024px, quality 88; lossy texture derivative"
+    }
+  ],
+  "processing": {
+    "recipe": "Master preserves original 4K JPEG textures and geometry. Mobile uses same geometry with resized/re-encoded JPEG textures."
+  },
+  "validation": {
+    "status": "draft",
+    "gltf_validator": "not-run",
+    "web_viewer": "not-run",
+    "android_scene_viewer": "not-run",
+    "ios_quick_look": "not-run",
+    "notes": "Prior manifest reports GLB v2 header/length checks, trimesh load, 2 meshes and 2728 triangles, and matching master/mobile bounds. Independent target-device visual and native AR checks remain pending."
+  }
+}
