@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "replace-with-unique-id",
+  "slug": "replace-with-asset-slug",
+  "name": {
+    "en": "",
+    "fa": ""
+  },
+  "category": "choose-canonical-category-id",
+  "subcategory": "choose-canonical-subcategory-id",
+  "usage": "generic-sample",
+  "source": {
+    "type": "other",
+    "url": "",
+    "author": "",
+    "downloaded_at": "",
+    "original_filename": "",
+    "notes": ""
+  },
+  "license": {
+    "name": "unknown_pending_confirmation",
+    "url": "",
+    "redistribution_verified": false,
+    "evidence": "",
+    "attribution": ""
+  },
+  "dimensions": {
+    "unit": "m"
+  },
+  "geometry": {},
+  "files": [],
+  "processing": {
+    "toolchain": [],
+    "recipe": "",
+    "processed_at": ""
+  },
+  "validation": {
+    "status": "draft",
+    "gltf_validator": "not-run",
+    "web_viewer": "not-run",
+    "android_scene_viewer": "not-run",
+    "ios_quick_look": "not-run",
+    "notes": ""
+  }
+}
