@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mid-century-lounge-chair",
+  "slug": "mid-century-lounge-chair",
+  "name": {
+    "en": "Mid Century Lounge Chair",
+    "fa": "صندلی راحتی میدسنچری"
+  },
+  "category": "furniture",
+  "subcategory": "lounge-chairs",
+  "usage": "generic-sample",
+  "source": {
+    "type": "polyhaven",
+    "url": "https://polyhaven.com/a/mid_century_lounge_chair",
+    "author": "Kuutti Siitonen",
+    "downloaded_at": "",
+    "original_filename": "",
+    "notes": "Original downloaded package has not yet been added. Populate file metadata after inspecting the uploaded archive."
+  },
+  "license": {
+    "name": "CC0 1.0",
+    "url": "https://polyhaven.com/license",
+    "redistribution_verified": true,
+    "evidence": "Official Poly Haven asset page and Poly Haven license page; verify archive contents before publication.",
+    "attribution": "Kuutti Siitonen / Poly Haven"
+  },
+  "dimensions": {
+    "unit": "m"
+  },
+  "geometry": {},
+  "files": [
+    {
+      "role": "source",
+      "path": "source/original-package.zip",
+      "format": "zip"
+    }
+  ],
+  "processing": {
+    "toolchain": [],
+    "recipe": "",
+    "processed_at": ""
+  },
+  "validation": {
+    "status": "draft",
+    "gltf_validator": "not-run",
+    "web_viewer": "not-run",
+    "android_scene_viewer": "not-run",
+    "ios_quick_look": "not-run",
+    "notes": "Placeholder manifest only. Source package has not yet been uploaded or inspected; dimensions, geometry, file size, and hashes must be measured from the actual downloaded file."
+  }
+}
