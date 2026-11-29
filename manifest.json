@@ -1,0 +1,48 @@
+{
+  "id": "sofa-02",
+  "name": {
+    "en": "Sofa 02",
+    "fa": "مبل ۰۲"
+  },
+  "category": "furniture",
+  "subcategory": "sofas",
+  "status": "draft",
+  "source": {
+    "uploaded_filename": "sofa_02_4k.zip",
+    "source_url": null,
+    "author": null,
+    "license": "unknown_pending_confirmation",
+    "notes": "Original user-uploaded archive preserved unchanged; do not redistribute until source and license are confirmed."
+  },
+  "geometry": {
+    "mesh_count": 2,
+    "triangle_count": 2728,
+    "bounds": {
+      "x_m": 1.80716735,
+      "y_m": 0.70948893,
+      "z_m": 0.81775138
+    },
+    "unit": "meters_assumed_from_source_scale",
+    "dimensions_status": "estimated_from_glTF_bounds_not_manufacturer_verified"
+  },
+  "files": {
+    "original_archive": "sofa_02_4k.zip",
+    "master": "sofa_02_master.glb",
+    "mobile": "sofa_02_mobile.glb"
+  },
+  "processing": {
+    "master": "GLTF 2.0 packaged as GLB; original geometry and original 4K JPEG textures retained.",
+    "mobile": "Same geometry; JPEG textures resized to maximum 1024px and encoded at quality 88. This is a lossy texture derivative.",
+    "validation": [
+      "GLB v2 header and declared length checked",
+      "Loaded successfully with trimesh",
+      "2 mesh geometries and 2728 triangles detected",
+      "Master/mobile bounds match"
+    ],
+    "not_yet_validated": [
+      "Android Scene Viewer native AR",
+      "iOS Quick Look",
+      "in-browser visual comparison on target device"
+    ]
+  }
+}
