@@ -259,7 +259,7 @@
       ]
     },
     {
-      "id": "wall-coverings",
+      "id": "wall-covering",
       "label": "Wall coverings and decorative panels",
       "label_fa": "دیوارپوش و کاغذدیواری",
       "priority": 8,
@@ -286,7 +286,8 @@
         "pbr-material",
         "glb",
         "gltf"
-      ]
+      ],
+      "asset_directory": "wall-coverings"
     },
     {
       "id": "ceiling",
@@ -315,7 +316,7 @@
       ]
     },
     {
-      "id": "carpets",
+      "id": "carpet",
       "label": "Carpets, rugs and textiles",
       "label_fa": "فرش، قالیچه و منسوجات",
       "priority": 10,
@@ -343,7 +344,8 @@
         "pbr-material",
         "webp",
         "png"
-      ]
+      ],
+      "asset_directory": "carpets"
     },
     {
       "id": "materials",
@@ -408,5 +410,22 @@
         "hdr"
       ]
     }
-  ]
+  ],
+  "category_id_compatibility": {
+    "note": "Category IDs must match assets/catalog/products.schema.json in uyuyfu/interior-vision. Folder names may remain plural where that is the existing repository layout.",
+    "ids": [
+      "kitchen",
+      "tiles-ceramics-stone",
+      "doors",
+      "furniture",
+      "lighting",
+      "bathroom",
+      "flooring",
+      "wall-covering",
+      "ceiling",
+      "carpet",
+      "materials",
+      "environments"
+    ]
+  }
 }
