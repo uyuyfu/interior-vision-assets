@@ -34,6 +34,8 @@ Status: candidate shortlist only. No binary model files have been copied into th
 | Wall extraction hood | https://www.innerscene.com/tools/library/3d-parts/extract-canopy-fixture-b82febca | 274 KB | Brushed steel/graphite PBR, about 8k tris | CC0 1.0 | Candidate |
 | Ceramic hob | https://www.innerscene.com/tools/library/3d-parts/ceramic-hob-ff1dd79c | 295 KB | 590 x 520 mm cooktop | CC0 1.0 | Candidate |
 | Electric cooker | https://tevy.dev/models/cooker | 312 KB LOD0; 122 KB LOD1; 47 KB LOD2 | Oven door opens, cook zones have separate material | CC0 1.0 | Candidate |
+| Separate stainless sink | https://www.innerscene.com/tools/library/3d-parts/prep-sink-stainless-inset-sink-c61686eb | 275 KB | 994 x 535 mm, brushed stainless PBR, about 8k tris | CC0 1.0 | Candidate |
+| Separate kitchen faucet | https://www.innerscene.com/tools/library/3d-parts/bridge-mixer-bridge-kitchen-faucet-0e82e8b6 | 216 KB | Satin bronze, gooseneck mixer, about 6k tris | CC0 1.0 | Candidate |
 
 ## Priority C — complete kitchen scenes / islands
 
@@ -65,7 +67,7 @@ Vinish.Dev kitchen pack: https://vinish.dev/free-3d-models/kitchen
 
 1. Download Tevy base door, drawer, wall cabinet, and sink unit.
 2. Download Tevy black microwave and Innerscene wall oven/microwave tower.
-3. Download Innerscene slim hood and ceramic hob.
+3. Download Innerscene slim hood, ceramic hob, separate sink and faucet.
 4. Download the CC0 pantry and one island scene.
 5. Inspect and compare visually, record SHA-256, byte size, dimensions, triangle count, texture dimensions, and LOD results.
 6. Only after these checks, add approved assets to `catalog/assets.json` and integrate them into the INTERIOR VISION product configurator.
