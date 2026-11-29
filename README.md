@@ -16,7 +16,7 @@ A curated, provenance-first 3D asset library for the Interior Vision platform.
 - `schemas/` — JSON schemas for asset manifests and catalog entries.
 - `docs/` — upload, processing, licensing, and quality procedures.
 - `scripts/` — repeatable validation and processing utilities.
-- `furniture/`, `carpets/`, `cabinets/`, `flooring/`, `wall-coverings/`, `ceiling/`, `materials/`, `environments/` — categorized assets.
+- `kitchen/`, `tiles-ceramics-stone/`, `doors/`, `furniture/`, `lighting/`, `bathroom/`, `flooring/`, `wall-coverings/`, `ceiling/`, `carpets/`, `materials/`, `environments/` — categorized asset intake roots.
 - `previews/` — lightweight preview images.
 
 ## Upload workflow
@@ -27,4 +27,4 @@ A curated, provenance-first 3D asset library for the Interior Vision platform.
 4. Run the documented validation/optimization pipeline.
 5. Publish only after license, geometry, dimensions, and target-device checks pass.
 
-See `docs/` for the detailed contributor workflow. The repository is an asset source, not a production CDN; review bandwidth and hosting needs before large-scale delivery.
+See `catalog/categories.json` for the canonical bilingual category registry, `docs/category-taxonomy.md` for category and licensing rules, and `docs/model-intake-checklist.md` for the upload and QA checklist. Use `templates/asset-manifest.template.json` for every manually downloaded model. The repository is an asset source, not a production CDN; review bandwidth and hosting needs before large-scale delivery.

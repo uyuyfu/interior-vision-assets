@@ -1,13 +1,412 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
+  "purpose": "Canonical taxonomy for generic demo assets and manufacturer-authorized product assets. Category registration does not imply that any model has been downloaded, licensed, validated, or published.",
+  "category_rules": {
+    "ids": "Stable lowercase kebab-case identifiers. Do not rename IDs after assets reference them.",
+    "assets": "Every model must have its own manifest. Keep generic samples separate from manufacturer-authorized products.",
+    "textures": "Tileable surface materials belong in materials or the relevant surface category; product geometry belongs in its product category.",
+    "formats": [
+      "glb",
+      "gltf",
+      "ktx2",
+      "webp",
+      "png",
+      "jpg",
+      "usdz"
+    ],
+    "preferred_delivery": "GLB with glTF 2.0; KTX2 or WebP textures; preserve original source separately.",
+    "licensing": "CC0 preferred. CC BY requires attribution. Unknown or non-redistributable licenses must not be published."
+  },
   "categories": [
-    {"id":"furniture","label":"Furniture","subcategories":["sofas","chairs","tables","beds","storage"]},
-    {"id":"carpets","label":"Carpets and rugs","subcategories":["area-rugs","runners","custom-manufacturer-designs"]},
-    {"id":"cabinets","label":"Cabinetry","subcategories":["kitchen","wardrobe","bathroom","storage"]},
-    {"id":"flooring","label":"Flooring","subcategories":["parquet","laminate","tile","vinyl"]},
-    {"id":"wall-coverings","label":"Wall coverings","subcategories":["wallpaper","panels","paint-and-plaster"]},
-    {"id":"ceiling","label":"Ceiling systems","subcategories":["panels","decorative","lighting-elements"]},
-    {"id":"materials","label":"Materials and textures","subcategories":["wood","stone","fabric","metal","plaster"]},
-    {"id":"environments","label":"Environments","subcategories":["rooms","showrooms","studio-scenes"]}
+    {
+      "id": "kitchen",
+      "label": "Kitchen and cabinetry",
+      "label_fa": "آشپزخانه و کابینت",
+      "priority": 1,
+      "subcategories": [
+        "base-cabinets",
+        "wall-cabinets",
+        "tall-units",
+        "pantry-units",
+        "islands",
+        "peninsulas",
+        "countertops",
+        "cabinet-doors",
+        "drawers",
+        "handles-hardware",
+        "hinges-slides",
+        "pull-out-storage",
+        "corner-systems",
+        "sinks",
+        "faucets",
+        "cooktops",
+        "ovens",
+        "microwaves",
+        "range-hoods",
+        "refrigerators",
+        "dishwashers",
+        "washing-machines",
+        "kitchen-accessories"
+      ],
+      "interaction": [
+        "modular-placement",
+        "door-pivot",
+        "drawer-slide",
+        "material-and-color-variants"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "pbr-material"
+      ]
+    },
+    {
+      "id": "tiles-ceramics-stone",
+      "label": "Tiles, ceramics and slabs",
+      "label_fa": "کاشی، سرامیک و اسلب",
+      "priority": 2,
+      "subcategories": [
+        "wall-tiles",
+        "floor-tiles",
+        "porcelain",
+        "large-format-slabs",
+        "marble-look",
+        "travertine",
+        "granite",
+        "mosaic",
+        "geometric-tiles",
+        "3d-decorative-tiles",
+        "backsplash",
+        "grout-materials",
+        "natural-stone"
+      ],
+      "interaction": [
+        "tileable-surface",
+        "real-world-repeat-scale",
+        "grout-width-and-color",
+        "pattern-layout"
+      ],
+      "asset_types": [
+        "pbr-material",
+        "glb",
+        "gltf"
+      ]
+    },
+    {
+      "id": "doors",
+      "label": "Doors, frames and hardware",
+      "label_fa": "درب، چهارچوب و یراق‌آلات",
+      "priority": 3,
+      "subcategories": [
+        "interior-doors",
+        "bathroom-doors",
+        "bedroom-doors",
+        "mDF-doors",
+        "pvc-abs-doors",
+        "natural-wood-doors",
+        "security-doors",
+        "classic-carved-doors",
+        "glass-doors",
+        "frameless-doors",
+        "sliding-doors",
+        "barn-doors",
+        "pivot-doors",
+        "folding-doors",
+        "door-frames",
+        "handles-locks",
+        "hinges"
+      ],
+      "interaction": [
+        "hinge-pivot-open-close",
+        "sliding-track",
+        "separate-frame-and-leaf",
+        "hardware-variants"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf"
+      ]
+    },
+    {
+      "id": "furniture",
+      "label": "Furniture and decor",
+      "label_fa": "مبلمان و دکوراسیون",
+      "priority": 4,
+      "subcategories": [
+        "sofas",
+        "sectional-sofas",
+        "armchairs",
+        "chairs",
+        "benches",
+        "ottomans",
+        "coffee-tables",
+        "side-tables",
+        "dining-tables",
+        "desks",
+        "beds",
+        "bedside-tables",
+        "wardrobes",
+        "dressers",
+        "bookcases",
+        "shelving",
+        "tv-units",
+        "consoles",
+        "office-furniture",
+        "decorative-objects"
+      ],
+      "interaction": [
+        "placement-and-rotation",
+        "material-and-color-variants",
+        "modular-configuration"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf"
+      ]
+    },
+    {
+      "id": "lighting",
+      "label": "Lighting and chandeliers",
+      "label_fa": "لوستر و روشنایی",
+      "priority": 5,
+      "subcategories": [
+        "classic-chandeliers",
+        "modern-chandeliers",
+        "crystal-chandeliers",
+        "pendant-lights",
+        "island-pendants",
+        "linear-lights",
+        "ceiling-lights",
+        "recessed-lights",
+        "spotlights",
+        "wall-sconces",
+        "track-lighting",
+        "led-strips",
+        "outdoor-lighting"
+      ],
+      "interaction": [
+        "on-off",
+        "color-temperature",
+        "dimming",
+        "light-emission"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "ies",
+        "hdr"
+      ]
+    },
+    {
+      "id": "bathroom",
+      "label": "Bathroom and sanitaryware",
+      "label_fa": "حمام و سرویس بهداشتی",
+      "priority": 6,
+      "subcategories": [
+        "vanities",
+        "washbasins",
+        "toilets",
+        "bidets",
+        "bathtubs",
+        "jacuzzis",
+        "showers",
+        "shower-enclosures",
+        "shower-trays",
+        "faucets",
+        "mirrors",
+        "mirror-cabinets",
+        "towel-warmers",
+        "bathroom-accessories"
+      ],
+      "interaction": [
+        "placement",
+        "faucet-variants",
+        "door-or-screen-animation"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "pbr-material"
+      ]
+    },
+    {
+      "id": "flooring",
+      "label": "Flooring, parquet and carpet tiles",
+      "label_fa": "کف‌پوش، پارکت و لمینت",
+      "priority": 7,
+      "subcategories": [
+        "solid-wood-parquet",
+        "engineered-wood",
+        "laminate",
+        "spc",
+        "pvc-vinyl",
+        "herringbone-parquet",
+        "chevron-parquet",
+        "stone-flooring",
+        "epoxy-flooring",
+        "carpet-tiles"
+      ],
+      "interaction": [
+        "tileable-surface",
+        "board-direction",
+        "repeat-scale",
+        "pattern-layout"
+      ],
+      "asset_types": [
+        "pbr-material",
+        "glb",
+        "gltf"
+      ]
+    },
+    {
+      "id": "wall-coverings",
+      "label": "Wall coverings and decorative panels",
+      "label_fa": "دیوارپوش و کاغذدیواری",
+      "priority": 8,
+      "subcategories": [
+        "wallpaper",
+        "3d-wallpaper",
+        "pvc-panels",
+        "mdf-panels",
+        "wood-slat-panels",
+        "thermowood",
+        "marble-sheets",
+        "microcement",
+        "exposed-concrete",
+        "decorative-plaster",
+        "stone-cladding",
+        "fabric-wallcovering"
+      ],
+      "interaction": [
+        "tileable-surface",
+        "repeat-scale",
+        "panel-layout"
+      ],
+      "asset_types": [
+        "pbr-material",
+        "glb",
+        "gltf"
+      ]
+    },
+    {
+      "id": "ceiling",
+      "label": "Ceiling systems and details",
+      "label_fa": "سقف کاذب و پوشش سقف",
+      "priority": 9,
+      "subcategories": [
+        "suspended-ceilings",
+        "gypsum-board",
+        "metal-ceiling-tiles",
+        "acoustic-panels",
+        "stretch-ceilings",
+        "decorative-moldings",
+        "cornices",
+        "ceiling-panels",
+        "cove-lighting"
+      ],
+      "interaction": [
+        "modular-layout",
+        "lighting-integration"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "pbr-material"
+      ]
+    },
+    {
+      "id": "carpets",
+      "label": "Carpets, rugs and textiles",
+      "label_fa": "فرش، قالیچه و منسوجات",
+      "priority": 10,
+      "subcategories": [
+        "machine-made-carpets",
+        "handwoven-persian-carpets",
+        "area-rugs",
+        "runners",
+        "kilim",
+        "jajim",
+        "modern-rugs",
+        "doormats",
+        "wall-to-wall-carpet",
+        "upholstery-fabrics",
+        "curtains"
+      ],
+      "interaction": [
+        "product-image-texture-mapping",
+        "real-world-sizing",
+        "edge-and-pile-detail"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "pbr-material",
+        "webp",
+        "png"
+      ]
+    },
+    {
+      "id": "materials",
+      "label": "Shared PBR materials and textures",
+      "label_fa": "کتابخانه متریال و تکسچر",
+      "priority": 11,
+      "subcategories": [
+        "wood",
+        "stone",
+        "marble",
+        "granite",
+        "ceramic",
+        "concrete",
+        "plaster",
+        "paint",
+        "metal",
+        "glass",
+        "fabric",
+        "leather",
+        "plastic",
+        "rubber",
+        "water"
+      ],
+      "interaction": [
+        "pbr-parameter-control",
+        "tileable-repeat",
+        "normal-and-height-detail"
+      ],
+      "asset_types": [
+        "pbr-material",
+        "ktx2",
+        "webp",
+        "png",
+        "jpg"
+      ]
+    },
+    {
+      "id": "environments",
+      "label": "Rooms, showrooms and environments",
+      "label_fa": "فضاهای آماده و محیط‌ها",
+      "priority": 12,
+      "subcategories": [
+        "living-rooms",
+        "kitchens",
+        "bedrooms",
+        "bathrooms",
+        "dining-rooms",
+        "offices",
+        "retail-showrooms",
+        "empty-room-shells",
+        "studio-scenes",
+        "outdoor-terraces"
+      ],
+      "interaction": [
+        "room-measurement",
+        "surface-detection",
+        "lighting-presets"
+      ],
+      "asset_types": [
+        "glb",
+        "gltf",
+        "hdr"
+      ]
+    }
   ]
 }
