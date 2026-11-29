@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Interior Vision Asset Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "slug",
+    "category",
+    "usage",
+    "source",
+    "license",
+    "files",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string"
+        },
+        "fa": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "category": {
+      "type": "string"
+    },
+    "subcategory": {
+      "type": "string"
+    },
+    "usage": {
+      "enum": [
+        "generic-sample",
+        "manufacturer-authorized",
+        "user-provided",
+        "internal-test"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "polyhaven",
+            "ambientcg",
+            "sketchfab",
+            "manufacturer",
+            "user-upload",
+            "other"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "author": {
+          "type": "string"
+        },
+        "downloaded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "original_filename": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "name",
+        "redistribution_verified"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "redistribution_verified": {
+          "type": "boolean"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "enum": [
+            "m",
+            "cm",
+            "mm"
+          ]
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "depth": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "unit"
+      ],
+      "additionalProperties": false
+    },
+    "geometry": {
+      "type": "object",
+      "properties": {
+        "triangle_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mesh_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "material_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "path",
+          "format"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "source",
+              "master",
+              "web",
+              "mobile",
+              "ios",
+              "preview",
+              "texture"
+            ]
+          },
+          "path": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "compression": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "processing": {
+      "type": "object",
+      "properties": {
+        "toolchain": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recipe": {
+          "type": "string"
+        },
+        "processed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "pending",
+            "passed",
+            "failed"
+          ]
+        },
+        "gltf_validator": {
+          "enum": [
+            "not-run",
+            "passed",
+            "failed"
+          ]
+        },
+        "web_viewer": {
+          "enum": [
+            "not-run",
+            "passed",
+            "failed"
+          ]
+        },
+        "android_scene_viewer": {
+          "enum": [
+            "not-run",
+            "passed",
+            "failed",
+            "not-applicable"
+          ]
+        },
+        "ios_quick_look": {
+          "enum": [
+            "not-run",
+            "passed",
+            "failed",
+            "not-applicable"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
