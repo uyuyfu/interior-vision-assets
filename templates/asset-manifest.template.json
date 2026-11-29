@@ -11,15 +11,12 @@
   "usage": "generic-sample",
   "source": {
     "type": "other",
-    "url": "",
     "author": "",
-    "downloaded_at": "",
     "original_filename": "",
     "notes": ""
   },
   "license": {
     "name": "unknown_pending_confirmation",
-    "url": "",
     "redistribution_verified": false,
     "evidence": "",
     "attribution": ""
@@ -31,8 +28,7 @@
   "files": [],
   "processing": {
     "toolchain": [],
-    "recipe": "",
-    "processed_at": ""
+    "recipe": ""
   },
   "validation": {
     "status": "draft",
