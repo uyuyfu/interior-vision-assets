@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {"id":"furniture","label":"Furniture","subcategories":["sofas","chairs","tables","beds","storage"]},
+    {"id":"carpets","label":"Carpets and rugs","subcategories":["area-rugs","runners","custom-manufacturer-designs"]},
+    {"id":"cabinets","label":"Cabinetry","subcategories":["kitchen","wardrobe","bathroom","storage"]},
+    {"id":"flooring","label":"Flooring","subcategories":["parquet","laminate","tile","vinyl"]},
+    {"id":"wall-coverings","label":"Wall coverings","subcategories":["wallpaper","panels","paint-and-plaster"]},
+    {"id":"ceiling","label":"Ceiling systems","subcategories":["panels","decorative","lighting-elements"]},
+    {"id":"materials","label":"Materials and textures","subcategories":["wood","stone","fabric","metal","plaster"]},
+    {"id":"environments","label":"Environments","subcategories":["rooms","showrooms","studio-scenes"]}
+  ]
+}
