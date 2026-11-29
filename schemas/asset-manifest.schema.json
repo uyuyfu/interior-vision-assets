@@ -38,7 +38,21 @@
       "additionalProperties": false
     },
     "category": {
-      "type": "string"
+      "type": "string",
+      "enum": [
+        "kitchen",
+        "tiles-ceramics-stone",
+        "doors",
+        "furniture",
+        "lighting",
+        "bathroom",
+        "flooring",
+        "wall-covering",
+        "ceiling",
+        "carpet",
+        "materials",
+        "environments"
+      ]
     },
     "subcategory": {
       "type": "string"
